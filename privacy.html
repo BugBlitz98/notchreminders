@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Notch Reminders</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0b0d12;
+      --card: rgba(255, 255, 255, 0.05);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f3f5f9;
+      --muted: #a6b0c3;
+      --accent: #4da6ff;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f7fb;
+        --card: #ffffff;
+        --border: rgba(15, 23, 42, 0.10);
+        --text: #111827;
+        --muted: #4b5563;
+        --accent: #1d6fe8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.15rem;
+      color: var(--text);
+    }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Notch Reminders</h1>
+    <p class="meta">Effective Date: December 6, 2026</p>
+
+    <p>
+      <strong>Notch Reminders</strong> is a native macOS productivity application designed with a strict
+      <strong>local-first privacy</strong> approach. We do not collect, sell, rent, or transmit your personal data
+      to our own servers or to third-party analytics or advertising networks.
+    </p>
+
+    <h2>1. Data Stored Locally on Your Mac</h2>
+    <p>
+      Your reminders, focus timer sessions, daily scratchpad notes, app settings, and captured clipboard clips
+      are stored locally on your Mac inside your user Application Support container
+      (<code>planner.json</code> and local image clip files). This data never leaves your device unless you
+      explicitly export a JSON backup or enable Apple Reminders sync.
+    </p>
+
+    <h2>2. Optional System Permissions</h2>
+    <p>
+      Notch Reminders only requests macOS permissions when you choose to use the corresponding feature:
+    </p>
+    <ul>
+      <li>
+        <strong>Calendar Access (Optional):</strong> Used strictly in read-only mode via Apple's
+        EventKit framework to display up to 14 days of upcoming events, detect video meeting links
+        (such as Zoom, Google Meet, Microsoft Teams, Webex, or FaceTime), and help schedule reminders
+        around your free time. Notch Reminders never creates, modifies, or deletes calendar events.
+      </li>
+      <li>
+        <strong>Apple Reminders Access (Optional):</strong> Only used if you turn on
+        <em>Sync with Apple Reminders</em> in Settings, allowing tasks in the dedicated
+        "Notch Reminders" list to sync through your own Apple iCloud account across your devices.
+      </li>
+      <li>
+        <strong>Microphone &amp; Speech Recognition (Optional):</strong> Only activated when you click the
+        microphone button to dictate a reminder. Audio is processed using Apple's Speech framework
+        (preferring on-device recognition where supported) solely to transcribe your spoken task.
+        Audio is not recorded or stored by Notch Reminders.
+      </li>
+      <li>
+        <strong>Clipboard &amp; Clips (Optional):</strong> When <em>Capture Clips</em> is enabled, Notch Reminders
+        monitors changes on your local macOS pasteboard so you can view, copy, or turn recent text, links,
+        or images into reminders. You can disable Clips anytime in the Clips tab.
+      </li>
+    </ul>
+
+    <h2>3. No Analytics, Ads, or Tracking</h2>
+    <p>
+      Notch Reminders contains no third-party analytics SDKs, crash-reporting trackers, advertising identifiers,
+      or user profiling. The app makes no background network calls to developer-controlled servers.
+    </p>
+
+    <h2>4. Your Control &amp; Data Deletion</h2>
+    <p>
+      You remain in complete control of your data at all times:
+    </p>
+    <ul>
+      <li>You can delete individual reminders, notes, or clips directly inside the app.</li>
+      <li>You can export or import your planner data as a JSON file from <strong>Settings</strong>.</li>
+      <li>Deleting Notch Reminders or clearing its local Application Support folder removes all locally stored data.</li>
+    </ul>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Because Notch Reminders does not collect personal information from any user, it does not knowingly
+      collect data from children under 13 (or the applicable age in your jurisdiction).
+    </p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      If future updates introduce new optional features that affect privacy, this Privacy Policy will be
+      updated with a new effective date prior to release.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      If you have questions about this Privacy Policy or Notch Reminders, contact:
+      <a href="mailto:support@yourdomain.com">support@yourdomain.com</a>
+    </p>
+  </main>
+</body>
+</html>
